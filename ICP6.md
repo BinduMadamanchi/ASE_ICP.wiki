@@ -2,7 +2,7 @@
 
 **CLASS ID** : 32
 
-**AIM** : To develop a simple ionic application using ionic template 'tabs' which will have a home page, about and register pages.
+**AIM** : To develop a simple ionic application using ionic template 'tabs' with Login and Rgister pages.
 
 **DESCRIPTION ABOUT THIS PROJECT:**  Ionic is used to create a native applications and hybrid apps very fastly. In this project i have used the ionic template 'tabs' where this template have three tabs Home,About and Contact pages.
  * Through home page, user will be able to login to the application.
@@ -27,6 +27,19 @@
 
 ![](https://github.com/BinduMadamanchi/ASE_ICP/blob/master/ICP_6/Documentation/register-ts.PNG?raw=true)
 
+**Steps to run the Application :**
+
+Execute the following commands
+
+$ npm install -g cordova ionic
+
+$ ionic start welcomeapp tabs (here app name = welcomeapp)
+
+$ cd welcomeapp
+
+$ ionic serve
+
+![](https://github.com/BinduMadamanchi/ASE_ICP/blob/master/ICP_6/Documentation/IonicProjCreation.PNG?raw=true)
 
 **OUTPUT SCREENSHOTS:**
 
