@@ -9,7 +9,7 @@
  * Through about page, user will be able to register
  * And Contact page contains contact details.
 
-**Tools Used : **
+**Tools Used :** 
 
 * Command Prompt
 * Brackets
@@ -29,7 +29,7 @@
 
 **Steps to run the Application :**
 
-Execute the following commands
+We have implemented the code in Brackets and Executed the following commands in command prompt :
 
 $ npm install -g cordova ionic
 
@@ -63,7 +63,7 @@ https://youtu.be/j_B-d-_32CA
 
 [Link](https://youtu.be/j_B-d-_32CA)
 
-**Conclusion : **
+**Conclusion :**
 
 Through this tutorial, i have learnt how to develop a basic ionic applications using ionic templates tabs, sidemenu.
 
