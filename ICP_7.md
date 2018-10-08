@@ -15,56 +15,42 @@
 
 **CODE SNIPPETS:**
 
-![](https://github.com/BinduMadamanchi/ASE_ICP/blob/master/ICP_6/Documentation/home-html.PNG?raw=true)
+![](https://github.com/BinduMadamanchi/ICP-7/blob/master/Documentation/CodeSnippet1.PNG?raw=true)
 
-![](https://github.com/BinduMadamanchi/ASE_ICP/blob/master/ICP_6/Documentation/home-ts.PNG?raw=true)
-
-![](https://github.com/BinduMadamanchi/ASE_ICP/blob/master/ICP_6/Documentation/about-html.PNG?raw=true)
-
-![](https://github.com/BinduMadamanchi/ASE_ICP/blob/master/ICP_6/Documentation/about-ts.PNG?raw=true)
-
-![](https://github.com/BinduMadamanchi/ASE_ICP/blob/master/ICP_6/Documentation/register-ts.PNG?raw=true)
 
 **Steps to run the Application :**
 
 We have implemented the code in Brackets and Executed the following commands in command prompt :
 
-$ npm install -g cordova ionic
-
-$ ionic start welcomeapp tabs (here app name = welcomeapp)
-
-$ cd welcomeapp
+$ cd CS5551-Tutorial-VII\CS5551_Tutorial7_Plugin
 
 $ ionic serve
 
-![](https://github.com/BinduMadamanchi/ASE_ICP/blob/master/ICP_6/Documentation/IonicProjCreation.PNG?raw=true)
 
 **OUTPUT SCREENSHOTS:**
 
-This is the homepage where user can login/Register into the application:
+![](https://github.com/BinduMadamanchi/ICP-7/blob/master/Documentation/WhatsApp%20Image%202018-10-07%20at%2011.04.25%20PM.jpeg?raw=true)
 
-![](https://github.com/BinduMadamanchi/ASE_ICP/blob/master/ICP_6/Documentation/loginsuccess.PNG?raw=true)
+![](https://github.com/BinduMadamanchi/ICP-7/blob/master/Documentation/WhatsApp%20Image%202018-10-07%20at%2011.36.00%20PM%20(1).jpeg?raw=true)
 
-![](https://github.com/BinduMadamanchi/ASE_ICP/blob/master/ICP_6/Documentation/loginfailure.PNG?raw=true)
+![](https://github.com/BinduMadamanchi/ICP-7/blob/master/Documentation/WhatsApp%20Image%202018-10-07%20at%2011.36.00%20PM%20(2).jpeg?raw=true)
 
-![](https://github.com/BinduMadamanchi/ASE_ICP/blob/master/ICP_6/Documentation/Register.PNG?raw=true)
+![](https://github.com/BinduMadamanchi/ICP-7/blob/master/Documentation/WhatsApp%20Image%202018-10-07%20at%2011.36.00%20PM.jpeg?raw=true)
 
-![](https://github.com/BinduMadamanchi/ASE_ICP/blob/master/ICP_6/Documentation/registrationsuccess.PNG?raw=true)
-
-
-We can see from above screenshots that user is able to login to the application from home tab and able to Register from about tab.
-
+We can see from above screenshots that user is able to login to the application using his credentials, and able to capture the picture.
 
 **YOUTUBE LINK :**
 
-https://youtu.be/j_B-d-_32CA
+https://www.youtube.com/watch?v=d7-ItCFUczY
 
-[Link](https://youtu.be/j_B-d-_32CA)
+[Link](https://www.youtube.com/watch?v=d7-ItCFUczY)
 
 **Conclusion :**
 
-Through this tutorial, i have learnt how to develop a basic ionic applications using ionic templates tabs, sidemenu.
+Through this tutorial, i have learnt how to use firebase for real purpose database applications and how to set authentication for our projects.
 
 **References:**
 
 * Class tutorial
+
+* YouTube
